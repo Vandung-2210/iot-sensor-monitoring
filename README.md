@@ -1,5 +1,9 @@
 # IoT Sensor Monitoring System (.NET 10)
 
+- Họ và tên: Đinh Văn Dũng
+- Mã sinh viên: DTC245200385
+- Đề tài 06: Hệ thống giám sát cảm biến IoT
+
 Hệ thống giám sát cảm biến IoT theo kiến trúc đa dịch vụ (multi-service), xây dựng trên **.NET 10**, **PostgreSQL**, **RabbitMQ (v7.x Async API)** và **SignalR** để thu thập dữ liệu đo, kiểm tra ngưỡng và phát cảnh báo realtime.
 
 ## Kiến trúc hệ thống
